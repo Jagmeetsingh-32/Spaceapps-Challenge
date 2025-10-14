@@ -6,7 +6,7 @@ The app allows users to **view real-time weather data** from anywhere in the wor
 It integrates weather APIs to display parameters like temperature, humidity, pressure, and wind speed for the selected location.
 
 🚀 The live application is hosted on **Vercel**:  
-👉 [**View Live Weather App**](https://your-vercel-link.vercel.app)
+👉 [**View Live Weather App**](https://climatenet.vercel.app/)
 
 ---
 
@@ -43,7 +43,7 @@ By combining **React**, **Node.js**, and **weather APIs**, we created a lightwei
 
 This project was officially submitted to the **NASA Space Apps Challenge 2025**, and our team received the **Certificate of Participation** for successful completion and project submission.  
 
-📜 **Certificate Link:** [View Certificate on LinkedIn](https://your-linkedin-certificate-link)
+📜 **Certificate Link:** [View Certificate on LinkedIn](https://www.linkedin.com/posts/jagmeet-singh-9b28a1305_what-an-incredible-weekend-our-team-activity-7381003307852517378-HYWO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE3oZlYBDhOZ-wJEcgxh3l8vb7lpUMWe3zc)
 
 ---
 
